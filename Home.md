@@ -1,15 +1,5 @@
 This is a place to find tutorials and API documentation to create vehicles and interact with Glide features via code.
 
-## State/Realm Icons
-
-While browsing pages, you may find icons that tell you where a feature is available.
-
-`TODO: Icon explanation`
-
-![Server](images/realm_server.png)
-![Client](images/realm_client.png)
-![Shared](images/realm_shared.png)
-
 ## Tutorials
 
 `TODO: Add links`
@@ -17,3 +7,13 @@ While browsing pages, you may find icons that tell you where a feature is availa
 ## API Documentation
 
 `TODO: Add links`
+
+## State/Realm Icons
+
+While browsing pages, you may find [State/Realm](https://wiki.facepunch.com/gmod/States) icons. These tell you where a specific feature or API function can be used.
+
+| Icon | Description
+| ---- | -----------
+| ![SERVER](images/realm_server.png) | The feature is only available on the [SERVER](https://wiki.facepunch.com/gmod/States#server).
+| ![CLIENT](images/realm_client.png) | The feature is only available on the [CLIENT](https://wiki.facepunch.com/gmod/States#client).
+| ![Shared](images/realm_shared.png) | The feature is available on both `SERVER` and `CLIENT`.
