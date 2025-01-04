@@ -1,8 +1,8 @@
-# Glide Wiki
+### Glide Wiki
 
 * [Home][home]
 
-# API
+### API
 * [Global Constants][apiglobalconstants]
 * [Global Functions][apiglobalfunctions]
 
