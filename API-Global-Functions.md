@@ -36,7 +36,7 @@ Checks if a certain entity is a children of another entity class, no matter how 
 ***
 ### ![Shared](images/realm_shared.png) `boolean = Glide.IsAircraft( Entity vehicle )`
 
-Checks the vehicle's [`VehicleType`](#-glidevehicle_type), returns `true` if it's an plane or helicopter.
+Checks the vehicle's [`VehicleType`](API-Global-Constants#-glidevehicle_type), returns `true` if it's an plane or helicopter.
 
 ***
 ### ![Shared](images/realm_shared.png) `Glide.HideEntity( Entity ent, boolean hide )`
@@ -51,4 +51,4 @@ If you ever need Gmod's [`Lerp`](https://wiki.facepunch.com/gmod/Global.Lerp) fu
 ***
 ### ![Shared](images/realm_shared.png) `Glide.ExpDecayAngle( number a, number b, number decay, number dt )`
 
-Same as [`Glide.ExpDecay`](#-glideexp_decay), but works with numbers between 0 and 360, wrapping when necessary.
+Same as [`Glide.ExpDecay`](API-Global-Functions#-glideexpdecay-number-a-number-b-number-decay-number-dt-), but works with numbers between 0 and 360, wrapping when necessary.
