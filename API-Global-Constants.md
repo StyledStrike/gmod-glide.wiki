@@ -71,7 +71,7 @@ A table containing [surface material numbers](https://wiki.facepunch.com/gmod/En
 A table containing [surface material numbers](https://wiki.facepunch.com/gmod/Enums/MAT) as keys and numbers as values. These values are use by wheels to slow down the vehicle depending on which surface they are in contact with.
 
 ***
-### ![CLIENT](images/realm_client.png) `Glide.DEFAULT_HEADLIGHT_COLOR`
+### ![Shared](images/realm_shared.png) `Glide.DEFAULT_HEADLIGHT_COLOR`
 
 Default color for headlights. Used by some of the default cars included in the base, on their `Vehicle.LightSprites` and `Vehicle.Headlights` entity variables.
 
