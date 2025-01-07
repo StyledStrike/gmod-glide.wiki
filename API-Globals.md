@@ -19,7 +19,7 @@ Used on ![SERVER](images/realm_server.png) `Glide.CreateExplosion` and ![CLIENT]
 | Key | Value | Description
 | --- | ----- | -----------
 | `Glide.EXPLOSION_TYPE.MISSILE` | 0 | Default explosion, can be heard from very far away.
-| `Glide.EXPLOSION_TYPE.VEHICLE` | 1 | A larger version of `Glide.EXPLOSION_TYPE.MISSILE`, alos plays a metalic-like sound.
+| `Glide.EXPLOSION_TYPE.VEHICLE` | 1 | A larger version of `Glide.EXPLOSION_TYPE.MISSILE`, plays a metalic-like sound.
 | `Glide.EXPLOSION_TYPE.TURRET` | 2 | A small explosion, plays a very short sound, meant to happen in quick succession.
 
 ***
