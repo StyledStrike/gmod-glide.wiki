@@ -4,6 +4,7 @@
 
 ### Tutorials
 
+* [Editable Car Properties](https://github.com/StyledStrike/gmod-glide/wiki/Editable-Car-Properties)
 * [Notifications](https://github.com/StyledStrike/gmod-glide/wiki/Notifications)
 * [Map Surface Overrides](https://github.com/StyledStrike/gmod-glide/wiki/Map-Surface-Overrides)
 

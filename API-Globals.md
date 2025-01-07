@@ -202,7 +202,7 @@ Used by many dupeable Glide entities on ![SERVER](images/realm_server.png)[`ENTI
 
 Used by Glide wheels to calculate the sideways traction force depending on the `slipAngle`.
 
-For more details, see the `TODO: link to Editable Car Properties page` page.
+For more details, see the [this page](Editable-Car-Properties#traction-properties).
 
 ***
 ### ![SERVER](images/realm_server.png) `boolean = Glide.CanSpawnVehicle( Player ply )`
