@@ -8,5 +8,9 @@
 
 ### API
 
-* [Global Constants](https://github.com/StyledStrike/gmod-glide/wiki/API-Global-Constants)
-* [Global Functions](https://github.com/StyledStrike/gmod-glide/wiki/API-Global-Functions)
+* [Globals](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals)
+  * [Constants](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#constants)
+  * [Functions](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#functions)
+    * [Utilities](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#utilities)
+    * [Input](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#input)
+    * [Weaponry](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#weaponry)
