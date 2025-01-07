@@ -1,0 +1,1 @@
+Glide comes with a custom notification system. This page will show you how to use it and provide some examples.
