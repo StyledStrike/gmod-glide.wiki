@@ -26,4 +26,5 @@ You can add more lines, of course. For example, you could make dirt behave like 
 
 For our example, we have saved it to: `your-addon-folder/data_static/surface_overrides/gm_boreas.json`
 
-Keep in mind, at the time of writing this, these overrides apply to all materials on the whole map due to performance limitations. You also have to load the map everytime you make changes to that _.json_ file.
+Keep in mind, at the time of writing this, these overrides apply to all materials on the whole map due to performance limitations.
+When you make changes to that _.json_ file, you have to reload the map to see those changes take effect.
