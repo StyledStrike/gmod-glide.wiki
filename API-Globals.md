@@ -153,7 +153,7 @@ Checks if a certain entity is a children of another entity class, no matter how 
 ***
 ### ![Shared](images/realm_shared.png) `boolean = Glide.IsAircraft( Entity vehicle )`
 
-Checks the vehicle's [`VehicleType`](API-Global-Constants#-glidevehicle_type), returns `true` if it's an plane or helicopter.
+Checks the vehicle's [`VehicleType`](#-glidevehicle_type), returns `true` if it's an plane or helicopter.
 
 ***
 ### ![Shared](images/realm_shared.png) `Glide.HideEntity( Entity ent, boolean hide )`
@@ -161,14 +161,53 @@ Checks the vehicle's [`VehicleType`](API-Global-Constants#-glidevehicle_type), r
 Hides an entity without using `SetNoDraw`. `SetNoDraw` can cause the entity to not exist on `Entity:GetChildren` clientside, so use this when you need to hide wheels, seats, or other parts of the vehicle.
 
 ***
-### ![Shared](images/realm_shared.png) `Glide.ExpDecay( number a, number b, number decay, number dt )`
+### ![Shared](images/realm_shared.png) `number = Glide.ExpDecay( number a, number b, number decay, number dt )`
 
 If you ever need Gmod's [`Lerp`](https://wiki.facepunch.com/gmod/Global.Lerp) function, use this instead. `Lerp` is not consistent on different framerates/tickrates.
 
 ***
-### ![Shared](images/realm_shared.png) `Glide.ExpDecayAngle( number a, number b, number decay, number dt )`
+### ![Shared](images/realm_shared.png) `number = Glide.ExpDecayAngle( number a, number b, number decay, number dt )`
 
-Same as [`Glide.ExpDecay`](#-glideexpdecay-number-a-number-b-number-decay-number-dt-), but works with numbers between 0 and 360, wrapping when necessary.
+Same as [`Glide.ExpDecay`](#-number-glideexpdecay-number-a-number-b-number-decay-number-dt-), but works with numbers between 0 and 360, wrapping when necessary.
+
+***
+### ![SERVER](images/realm_server.png) `Glide.ClampForce( Vector force )`
+
+Ensures that the `force` is within the range of a float and engine limits, to prevent crashes when applying it.
+Returns nothing since it modifies the `force` Vector instance itself.
+
+***
+### ![SERVER](images/realm_server.png) `Glide.FilterEntityCopyTable( table data, table nwFields, table entFields )`
+
+Filters keys from a [EntityCopyData](https://wiki.facepunch.com/gmod/Structures/EntityCopyData) table that was given by ![SERVER](images/realm_server.png)[`ENTITY:OnEntityCopyTableFinish`](https://wiki.facepunch.com/gmod/ENTITY:OnEntityCopyTableFinish).
+
+Only the required key-values, desired network variables (using the `nwFields`) and desired entity variables (using `entFields`) will be kept on the `data` table.
+
+***
+### ![SERVER](images/realm_server.png) `Glide.PreEntityCopy( Entity ent )`
+
+Used by many dupeable Glide entities on ![SERVER](images/realm_server.png)[`ENTITY:PreEntityCopy`](https://wiki.facepunch.com/gmod/ENTITY:PreEntityCopy), to allow saving Wiremod connections to other entities.
+
+> ⚠ Warning: This function is used internally. Although you can use it, only do so if you know what you're doing.
+
+***
+### ![SERVER](images/realm_server.png) `Glide.PostEntityPaste( Player ply, Entity ent, table createdEntities )`
+
+Used by many dupeable Glide entities on ![SERVER](images/realm_server.png)[`ENTITY:PostEntityPaste`](https://wiki.facepunch.com/gmod/ENTITY:PostEntityPaste), to allow restoring Wiremod connections to other entities.
+
+> ⚠ Warning: This function is used internally. Although you can use it, only do so if you know what you're doing.
+
+***
+### ![SERVER](images/realm_server.png) `traction = Glide.TractionRamp( number slipAngle, number sideTractionMaxAng, number sideTractionMax, number sideTractionMin )`
+
+Used by Glide wheels to calculate the sideways traction force depending on the `slipAngle`.
+
+For more details, see the `TODO: link to Editable Car Properties page` page.
+
+***
+### ![SERVER](images/realm_server.png) `boolean = Glide.CanSpawnVehicle( Player ply )`
+
+Checks if the target `ply` has not reached the Glide vehicle limit yet.
 
 ## Input
 
@@ -204,7 +243,7 @@ Try to find the closest flare entity ahead of `dir`, within the specified `radiu
 
 Sends and shows a notification message to the target(s). `target` can be either a player entity or a table of player entities.
 
-`data` is a key-value table for properties of the notification (such as text, icon, sound, etc). You can find a list of parameters `TODO: link to notifications tutorial page`
+`data` is a key-value table for properties of the notification (such as text, icon, sound, etc). You can find a list of parameters `TODO: link to notifications tutorial page`.
 
 ***
 ### ![SERVER](images/realm_server.png) `Glide.SendLockOnDanger( Player target )`
