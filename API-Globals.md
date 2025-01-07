@@ -209,6 +209,39 @@ For more details, see the `TODO: link to Editable Car Properties page` page.
 
 Checks if the target `ply` has not reached the Glide vehicle limit yet.
 
+***
+### ![SERVER](images/realm_server.png) `Entity = Glide.VehicleFactory( Player ply, table data )`
+
+Used by Glide vehicles on ![SERVER](images/realm_server.png)[`duplicator.RegisterEntityClass`](https://wiki.facepunch.com/gmod/duplicator.RegisterEntityClass).
+
+It makes sure the duplicator system (or just spawning vehicles via the Spawn Menu) follows the limits from ![SERVER](images/realm_server.png)[`Glide.CanSpawnVehicle`](#-boolean--glidecanspawnvehicle-player-ply-) before creating a vehicle entity and returning 
+it.
+
+***
+### ![SERVER](images/realm_server.png) `boolean = Glide.CanLockVehicle( Player ply, Entity vehicle )`
+
+Check if a player can lock the vehicle's doors by either being it's creator or being a CPPI friend of the creator.
+
+***
+### ![SERVER](images/realm_server.png) `boolean = Glide.CanLockVehicle( Player ply, Entity vehicle )`
+
+Check if a player can lock the vehicle's doors by either being it's creator or being a [CPPI](https://ulyssesmod.net/archive/CPPI_v1-1.pdf) friend (prop protection buddy) of the creator.
+
+***
+### ![SERVER](images/realm_server.png) `boolean = Glide.CanEnterLockedVehicle( Player ply, Entity vehicle )`
+
+Checks if a player can enter a locked vehicle.
+
+***
+### ![SERVER](images/realm_server.png) `Glide.SwitchSeat( Player ply, number seatIndex )`
+
+If `ply` is in a Glide vehicle, switch them to the target `seatIndex`, if it's empty.
+
+***
+### ![SERVER](images/realm_server.png) `table = Glide.GetNearbyPlayers( Vector pos, number radius )`
+
+Finds and returns all human players near a certain position.
+
 ## Input
 
 ### ![SERVER](images/realm_server.png) `Glide.SetupPlayerInput( Player ply, table data )`
