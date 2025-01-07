@@ -2,11 +2,16 @@ This is a place to find tutorials and API documentation to create vehicles and i
 
 ## Tutorials
 
-`TODO: Add links`
+`TODO: Add more links`
+
+* [Map Surface Overrides](https://github.com/StyledStrike/gmod-glide/wiki/Map-Surface-Overrides)
 
 ## API Documentation
 
-`TODO: Add links`
+`TODO: Add more links`
+
+* [Global Constants](https://github.com/StyledStrike/gmod-glide/wiki/API-Global-Constants)
+* [Global Functions](https://github.com/StyledStrike/gmod-glide/wiki/API-Global-Functions)
 
 ## State/Realm Icons
 
