@@ -35,7 +35,7 @@ In Sandbox, these can be changed by looking at a vehicle, holding the context me
 | Name | Description |
 |------|-------------|
 | TurboCharged | Is the engine equipped with a turbocharger?
-| FastTransmission | Is the delay between gear switch and throttle be reduced?
+| FastTransmission | Is the delay between gear switch and throttle reduced?
 | MinRPM | Minimum engine flywheel RPM
 | MaxRPM | Maximum engine flywheel RPM
 | MinRPMTorque | Torque produced by the engine when spinning at `MinRPM`
