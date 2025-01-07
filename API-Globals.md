@@ -113,6 +113,7 @@ For the purposes of organization, functions are grouped into these categories:
 - [Input](#input)
 - [Weaponry](#weaponry)
 - [Networking](#networking)
+- [Ragdolls](#ragdolls)
 
 ## Utilities
 
@@ -221,3 +222,30 @@ Let the target(s) know about a incoming missile. This makes the `target` player(
 ### ![SERVER](images/realm_server.png) `Glide.SendViewPunch( Player target, number force )`
 
 Apply a camera view punch to the target's Glide camera, if it is active.
+
+## Ragdolls
+
+### ![SERVER](images/realm_server.png) `Glide.StoreSpawnInfo( Player ply )`
+
+Stores necessary data to respawn a player later, so it can restore health, armor and inventory.
+
+***
+### ![SERVER](images/realm_server.png) `Glide.RestoreSpawnInfo( Player ply, function restoreCallback )`
+
+Retores health, armor and inventory previously stored with ![SERVER](images/realm_server.png)[`Glide.StoreSpawnInfo`](#-glidestorespawninfo-player-ply-). Does nothing if there is no data from that function.
+
+`restoreCallback` is an optional function that will run after the player has "finished" respawning/restoring weapons.
+
+***
+### ![SERVER](images/realm_server.png) `Glide.RagdollPlayer( Player ply, Vector velocity, number unragdollTime )`
+
+Creates a ragdoll at `ply`'s position that matches the player's pose, makes the player spectate that ragdoll, and applies a `velocity` to the ragdoll. 
+
+`unragdollTime` is a optional number of seconds to automatically call ![SERVER](images/realm_server.png)[`Glide.UnRagdollPlayer`](#-glideunragdollplayer-player-ply-function-restorecallback-) after that time has passed.
+
+***
+### ![SERVER](images/realm_server.png) `Glide.UnRagdollPlayer( Player ply, function restoreCallback )`
+
+If the player is still ragdolled, stops spectating the ragdoll, removes it, respawns the player and then calls ![SERVER](images/realm_server.png)[`Glide.RestoreSpawnInfo`](#-gliderestorespawninfo-player-ply-function-restorecallback-).
+
+`restoreCallback` is an optional function that will run after the player has "finished" respawning/restoring weapons.
