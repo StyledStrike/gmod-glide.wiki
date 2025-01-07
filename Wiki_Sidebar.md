@@ -14,3 +14,5 @@
     * [Utilities](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#utilities)
     * [Input](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#input)
     * [Weaponry](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#weaponry)
+    * [Networking](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#networking)
+    * [Ragdolls](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#ragdolls)
