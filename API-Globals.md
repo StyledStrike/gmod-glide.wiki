@@ -276,7 +276,7 @@ Try to find the closest flare entity ahead of `dir`, within the specified `radiu
 
 Sends and shows a notification message to the target(s). `target` can be either a player entity or a table of player entities.
 
-`data` is a key-value table for properties of the notification (such as text, icon, sound, etc). You can find a list of parameters `TODO: link to notifications tutorial page`.
+`data` is a key-value table for properties of the notification (such as text, icon, sound, etc). You can find a list [here](https://github.com/StyledStrike/gmod-glide/wiki/Notifications).
 
 ***
 ### ![SERVER](images/realm_server.png) `Glide.SendLockOnDanger( Player target )`

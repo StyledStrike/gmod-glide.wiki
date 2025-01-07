@@ -4,6 +4,7 @@
 
 ### Tutorials
 
+* [Notifications](https://github.com/StyledStrike/gmod-glide/wiki/Notifications)
 * [Map Surface Overrides](https://github.com/StyledStrike/gmod-glide/wiki/Map-Surface-Overrides)
 
 ### API

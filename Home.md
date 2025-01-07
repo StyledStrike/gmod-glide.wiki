@@ -4,6 +4,7 @@ This is a place to find tutorials and API documentation to create vehicles and i
 
 `TODO: Add more links`
 
+* [Notifications](https://github.com/StyledStrike/gmod-glide/wiki/Notifications)
 * [Map Surface Overrides](https://github.com/StyledStrike/gmod-glide/wiki/Map-Surface-Overrides)
 
 ## API Documentation
@@ -13,6 +14,11 @@ This is a place to find tutorials and API documentation to create vehicles and i
 * [Globals](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals)
   * [Constants](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#constants)
   * [Functions](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#functions)
+    * [Utilities](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#utilities)
+    * [Input](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#input)
+    * [Weaponry](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#weaponry)
+    * [Networking](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#networking)
+    * [Ragdolls](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#ragdolls)
 
 ## State/Realm Icons
 
