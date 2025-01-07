@@ -232,7 +232,7 @@ Stores necessary data to respawn a player later, so it can restore health, armor
 ***
 ### ![SERVER](images/realm_server.png) `Glide.RestoreSpawnInfo( Player ply, function restoreCallback )`
 
-Retores health, armor and inventory previously stored with ![SERVER](images/realm_server.png)[`Glide.StoreSpawnInfo`](#-glidestorespawninfo-player-ply-). Does nothing if there is no data from that function.
+Restores health, armor and inventory previously stored with ![SERVER](images/realm_server.png)[`Glide.StoreSpawnInfo`](#-glidestorespawninfo-player-ply-). Does nothing if there is no data from that function.
 
 `restoreCallback` is an optional function that will run after the player has "finished" respawning/restoring weapons.
 
