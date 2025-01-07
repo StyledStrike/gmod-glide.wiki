@@ -51,7 +51,7 @@ If you ever need Gmod's [`Lerp`](https://wiki.facepunch.com/gmod/Global.Lerp) fu
 ***
 ### ![Shared](images/realm_shared.png) `Glide.ExpDecayAngle( number a, number b, number decay, number dt )`
 
-Same as [`Glide.ExpDecay`](API-Global-Functions#-glideexpdecay-number-a-number-b-number-decay-number-dt-), but works with numbers between 0 and 360, wrapping when necessary.
+Same as [`Glide.ExpDecay`](#-glideexpdecay-number-a-number-b-number-decay-number-dt-), but works with numbers between 0 and 360, wrapping when necessary.
 
 ***
 ### ![SERVER](images/realm_server.png) `Entity = Glide.GetClosestFlare( Vector pos, Vector dir, number radius )`
