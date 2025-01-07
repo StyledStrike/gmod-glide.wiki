@@ -10,8 +10,9 @@ This is a place to find tutorials and API documentation to create vehicles and i
 
 `TODO: Add more links`
 
-* [Global Constants](https://github.com/StyledStrike/gmod-glide/wiki/API-Global-Constants)
-* [Global Functions](https://github.com/StyledStrike/gmod-glide/wiki/API-Global-Functions)
+* [Globals](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals)
+  * [Constants](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#constants)
+  * [Functions](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#functions)
 
 ## State/Realm Icons
 
