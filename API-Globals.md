@@ -112,6 +112,7 @@ For the purposes of organization, functions are grouped into these categories:
 - [Utilities](#utilities)
 - [Input](#input)
 - [Weaponry](#weaponry)
+- [Networking](#networking)
 
 ## Utilities
 
@@ -196,6 +197,27 @@ Stop listening to input events from this player.
 
 Try to find the closest flare entity ahead of `dir`, within the specified `radius`. This is faster than finding flares manually with `ents.FindByClass( "glide_flare" )`.
 
+## Networking
 
+### ![SERVER](images/realm_server.png) `Glide.SendNotification( Player target, table data )`
 
+Sends and shows a notification message to the target(s). `target` can be either a player entity or a table of player entities.
 
+`data` is a key-value table for properties of the notification (such as text, icon, sound, etc). You can find a list of parameters `TODO: link to notifications tutorial page`
+
+***
+### ![SERVER](images/realm_server.png) `Glide.SendLockOnDanger( Player target )`
+
+Let the target(s) know about a incoming lock-on. This currently has the effect of playing plays 3 short bleeps.
+
+***
+### ![SERVER](images/realm_server.png) `Glide.SendMissileDanger( Player target, Entity missile )`
+
+Let the target(s) know about a incoming missile. This makes the `target` player(s) track the `missile` entity and play shorter beeps as that missile gets closer.
+
+> Note: Although you can use any entity as the `missile`, that entity has to have a ![CLIENT](images/realm_client.png)`GetHasTarget` function, then it will be tracked as long as that function returns `true`.
+
+***
+### ![SERVER](images/realm_server.png) `Glide.SendViewPunch( Player target, number force )`
+
+Apply a camera view punch to the target's Glide camera, if it is active.
