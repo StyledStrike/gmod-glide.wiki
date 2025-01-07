@@ -65,12 +65,12 @@ Used by the input system to handle mouse input while flying aircraft.
 ***
 ### ![SERVER](images/realm_server.png) `Glide.SURFACE_GRIP`
 
-A table containing [surface material numbers](https://wiki.facepunch.com/gmod/Enums/MAT) as keys and numbers as values. These values are use by wheels to change the grip multiplier depending on which surface they are in contact with.
+A table containing [surface material numbers](https://wiki.facepunch.com/gmod/Enums/MAT) as keys and numbers as values. These values are used by wheels to change the grip multiplier depending on which surface they are in contact with.
 
 ***
 ### ![SERVER](images/realm_server.png) `Glide.SURFACE_RESISTANCE`
 
-A table containing [surface material numbers](https://wiki.facepunch.com/gmod/Enums/MAT) as keys and numbers as values. These values are use by wheels to slow down the vehicle depending on which surface they are in contact with.
+A table containing [surface material numbers](https://wiki.facepunch.com/gmod/Enums/MAT) as keys and numbers as values. These values are used by wheels to slow down the vehicle depending on which surface they are in contact with.
 
 ***
 ### ![Shared](images/realm_shared.png) `Glide.DEFAULT_HEADLIGHT_COLOR`
