@@ -5,6 +5,7 @@ This is a place to find tutorials and API documentation to create vehicles and i
 `TODO: Add more links`
 
 * [Editable Car Properties](https://github.com/StyledStrike/gmod-glide/wiki/Editable-Car-Properties)
+* [Vehicle Turrets](https://github.com/StyledStrike/gmod-glide/wiki/Vehicle-Turret)
 * [Notifications](https://github.com/StyledStrike/gmod-glide/wiki/Notifications)
 * [Map Surface Overrides](https://github.com/StyledStrike/gmod-glide/wiki/Map-Surface-Overrides)
 
