@@ -270,6 +270,13 @@ Stop listening to input events from this player.
 
 Try to find the closest flare entity ahead of `dir`, within the specified `radius`. This is faster than finding flares manually with `ents.FindByClass( "glide_flare" )`.
 
+***
+### ![SERVER](images/realm_server.png) `Entity = Glide.CreateTurret( Entity vehicle, Vector offset, Angle angles )`
+
+Creates a `glide_vehicle_turret` with the relative `offset` and `angles`, and add that weapon to the vehicle's `turretCount`.
+
+For more details about vehicle turrets, [see this page](Vehicle-Turret).
+
 ## Networking
 
 ### ![SERVER](images/realm_server.png) `Glide.SendNotification( Player target, table data )`
