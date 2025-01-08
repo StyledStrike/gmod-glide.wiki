@@ -4,7 +4,7 @@ This page describes vehicle turrets. These are player-usable, [predicted](https:
 
 > For tank cannons controlled by the driver, see `TODO: Link to Tanks page`.
 
-## Creating a turret
+# Creating a turret
 
 To create a turret, you have to use ![SERVER](images/realm_server.png)[`Glide.CreateTurret`](API-Globals#-entity--glidecreateturret-entity-vehicle-vector-offset-angle-angles-) inside of your vehicle's ![SERVER](images/realm_server.png)`ENT:CreateFeatures`, like this:
 
@@ -42,7 +42,7 @@ After creating a turret, you might want to change how it behaves or sounds like.
 
 #### Bullet offset
 
-To change where the bullets, muzzle flash and tracers comes from, you should use `turret:SetBulletOffset`.
+To change where bullets, muzzle flash and tracers comes from, you should use `turret:SetBulletOffset`.
 The offset is relative to the turret's body, in other words, it rotates with the turret.
 
 ![Turret offset example](images/turret_bullet_offset1.png)
@@ -51,7 +51,7 @@ The offset is relative to the turret's body, in other words, it rotates with the
 #### Fire rate and damage
 
 ```lua
--- You can set how ofter bullets are fired with this
+-- You can set how often bullets are fired with this
 turret:SetFireDelay( 0.5 ) -- Fire every half of a second
 
 -- You can set how much damage each bullet deals with this
@@ -89,7 +89,7 @@ turret:SetSingleShotSound( "" )
 
 ```lua
 -- To set a limit for the pitch angles, you can use these.
-turret:SetMinPitch( -40 ) -- Don't let the turret aim higher than 40 degrees (Yes, it's a negative number)
+turret:SetMinPitch( -40 ) -- Don't let the turret aim higher than -40 degrees (Yes, it's a negative number)
 turret:SetMinPitch( 50 ) -- Don't let the turret aim lower than 50 degrees (Yes, it's a positive number)
 
 -- You can also limit the yaw angles. These are relative to the turret angle.
@@ -171,7 +171,7 @@ end
 
 If you want to know more about crosshairs, [check this page](Vehicle-Weapons#crosshairs).
 
-## Manipulating the vehicle's model
+# Manipulating the vehicle's model
 
 Sometimes, the visual representation of your turret is part of the vehicle model itself.
 
@@ -211,8 +211,8 @@ local MY_TURRET_SEAT_INDEX = 1
 -- We're going to override a few functions from the base vehicle,
 -- but we might want the base vehicle to handle them too.
 
--- So, we are going to store our base vehicle class to use
--- it's original functions too.
+-- So, we are going to store our base vehicle class
+-- to use it's original functions when necessary.
 
 -- If your vehicle is a plane, helicopter, motorcycle, etc.
 -- replace "base_glide_car" with the correct class.
