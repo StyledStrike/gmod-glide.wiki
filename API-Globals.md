@@ -282,6 +282,99 @@ Creates a `glide_vehicle_turret` with the relative `offset` and `angles`, and ad
 
 For more details about vehicle turrets, [see this page](Vehicle-Turret).
 
+***
+### ![SERVER](images/realm_server.png) `Entity = Glide.FireMissile( Vector origin, Angle angle, Player attacker, Entity parent, Entity target )`
+
+Creates a `glide_missile`, and sets the specified `attacker` as the player who fired it.
+
+The missile will ignore collisions with `parent`.
+
+The `target` is a optional entity for the missile to follow.
+
+***
+### ![SERVER](images/realm_server.png) `Entity = Glide.FireProjectile( Vector origin, Angle angle, Player attacker, Entity parent )`
+
+Creates a `glide_projectile`, and sets the specified `attacker` as the player who fired it.
+
+The projectile will ignore collisions with `parent`.
+
+***
+### ![SERVER](images/realm_server.png) `Glide.FireBullet( table params, Trace traceData )`
+
+Fires a bullet given the specified values on the `params` table.
+
+`traceData` is a optional [Trace structure](https://wiki.facepunch.com/gmod/Structures/Trace). All parameters from it (except `start` and `endpos`) will be used to test the bullet's trace. It can be used to filter entities or collision groups, for example.
+
+#### Required parameters
+
+| Name | Type | Description |
+|------|------|-------------|
+| pos | Vector | Origin of the bullet
+| ang | Angle | Angle representing the direction of the bullet
+| attacker | Player | The player who fired the bullet
+
+#### Optional parameters
+
+| Name | Type | Description |
+|------|------|-------------|
+| inflictor | Entity | The entity that fired the bullet
+| spread | number | How much can the bullet randomly stray away from `ang`?
+| length | number | Max. distance the bullet can travel
+| damage | number | Bullet damage
+| isExplosive | boolean | Is the bullet going to explode when it hits?
+| explosionRadius | number | If `isExplosive` is true, this sets the blast radius
+| scale | number | Size of the tracer effect
+| tracerColor | Color | Color of the tracer effect
+| shellDirection | Vector | If set, throw a shell towards this direction
+
+#### Example
+
+Fires a explosive bullet, from the eye position of the first player to join the server.
+
+```lua
+local ply = Entity( 1 )
+
+Glide.FireBullet( {
+    pos = ply:EyePos(),
+    ang = ply:EyeAngles(),
+    attacker = ply,
+    isExplosive = true
+}, {
+    filter = ply -- Don't let the bullet trace hit this player
+} )
+```
+
+***
+### ![SERVER](images/realm_server.png) `Glide.CreateExplosion( Entity inflictor, Player attacker, Vector origin, number radius, number damage, Vector normal, Glide.EXPLOSION_TYPE explosionType )`
+
+Utility function to deal damage and send a explosion event to nearby players.
+
+`inflictor` is required. If `attacker` is not set or invalid, `inflictor` will be used as the attacker instead.
+
+You can find a list of types for `explosionType` [here](#-glideexplosion_type).
+
+***
+### ![SERVER](images/realm_server.png) `boolean, number = Glide.CanLockOnEntity( Entity ent, Vector origin, Vector normal, number threshold, number maxDistance, Player attacker, boolean includeEmpty, Trace traceData )`
+
+Returns `true` if the target entity can be locked on from a starting position (`origin`) and direction (`normal`).
+
+Part of that includes checking if the dot product between `normal` and the direction towards the target entity is larger than `threshold`. That dot product is also returned by this function.
+
+`attacker` is the player who is trying to lock-on.
+
+Set `includeEmpty` to `true` to include vehicles without a driver.
+
+`traceData` is a optional [Trace structure](https://wiki.facepunch.com/gmod/Structures/Trace), to make use of it's filtering options.
+
+***
+### ![SERVER](images/realm_server.png) `boolean, number = Glide.FindLockOnTarget( Vector origin, Vector normal, number threshold, number maxDistance, Player attacker, Trace traceData, table filter )`
+
+Finds all entities that we can lock on with ![SERVER](images/realm_server.png)`Glide.CanLockOnEntity`, then returns which one has the largest dot product between `normal` and the direction towards it.
+
+`traceData` is a optional [Trace structure](https://wiki.facepunch.com/gmod/Structures/Trace), to make use of it's filtering options.
+
+`filter` is a optional array of entities to ignore.
+
 ## Networking
 
 ### ![SERVER](images/realm_server.png) `Glide.SendNotification( Player target, table data )`
