@@ -14,7 +14,7 @@ When explosions happen, the network event will only be transmitted to clients th
 ***
 ### ![Shared](images/realm_shared.png) `Glide.EXPLOSION_TYPE`
 
-Used on ![SERVER](images/realm_server.png) `Glide.CreateExplosion` and ![CLIENT](images/realm_client.png) `Glide.CreateExplosion`.
+Used on ![SERVER](images/realm_server.png)[`Glide.CreateExplosion`](#-glidecreateexplosion-entity-inflictor-player-attacker-vector-origin-number-radius-number-damage-vector-normal-glideexplosion_type-explosiontype-) and ![CLIENT](images/realm_client.png) `Glide.CreateExplosion`.
 
 | Key | Value | Description
 | --- | ----- | -----------
@@ -246,6 +246,100 @@ If `ply` is in a Glide vehicle, switch them to the target `seatIndex`, if it's e
 ### ![SERVER](images/realm_server.png) `table = Glide.GetNearbyPlayers( Vector pos, number radius )`
 
 Finds and returns all human players near a certain position.
+
+***
+### ![CLIENT](images/realm_client.png) `Glide.CreateExplosion( Vector pos, Vector normal, Glide.EXPLOSION_TYPE explosionType )`
+
+Creates all the necessary particle and sound effects for an explosion, depending on the [type](#-glideexplosion_type).
+
+***
+### ![CLIENT](images/realm_client.png) `Vector = Glide.GetCameraAimPos()`
+
+Returns the position where the local player's Glide camera is aiming at.
+
+***
+### ![CLIENT](images/realm_client.png) `IMaterial = Glide.GetCachedIcon( string path )`
+
+Caches and returns a material created from the given image file `path`.
+
+***
+### ![CLIENT](images/realm_client.png) `Glide.DrawWeaponCrosshair( number x, number y, string icon, number size, Color color )`
+
+Draw a weapon crosshair. `icon` is a path to a image file. `size` is relative to the screen resolution.
+
+***
+### ![CLIENT](images/realm_client.png) `Glide.DrawWeaponSelection( string name, string icon )`
+
+Draw a "weapon selection" indicator on the screen. `icon` is a path to a image file.
+
+***
+### ![CLIENT](images/realm_client.png) `string = Glide.GetVehicleIcon( Glide.VEHICLE_TYPE vehicleType )`
+
+Given a [vehicle type](#-glidevehicle_type), returns the icon image file path for it.
+
+***
+### ![CLIENT](images/realm_client.png) `Glide.DrawHealthBar( number x, number y, number w, number h, number health, string icon )`
+
+Draw a health bar, as can be seen when aiming at a Glide vehicle.
+
+`health` is a value between `0` and `1`.
+
+`icon` is a optional path to a image file.
+
+***
+### ![CLIENT](images/realm_client.png) `Glide.DrawVehicleHealth( number x, number y, number w, number h, Glide.VEHICLE_TYPE vehicleType, number chassisHealth, number engineHealth )`
+
+Draw chassis and engine health bars, as can be seen when using the *Vehicle Repair* SWEP.
+
+`chassisHealth` and `engineHealth` are values between `0` and `1`.
+
+### ![CLIENT](images/realm_client.png) `Glide.DrawLightSprite( Vector pos, Vector dir, number size, Color color )`
+
+Draw a sprite meant to represent lights.
+
+***
+### ![CLIENT](images/realm_client.png) `Glide.EngineStream = Glide.CreateEngineStream( Entity parent )`
+
+Creates and returns a new [EngineStream](Engine-Stream).
+
+***
+### ![CLIENT](images/realm_client.png) `Glide.RangedFeature = Glide.CreateRangedFeature( Entity ent, number distance, number bias )`
+
+Creates and returns a new [RangedFeature](Ranged-Feature).
+
+***
+### ![CLIENT](images/realm_client.png) `Glide.UpdateFonts()`
+
+> ⚠ Warning: This function is used internally. Although you can use it, only do so if you know what you're doing.
+
+Recreates all fonts used by Glide. This is called automatically when the screen resolution changes.
+
+***
+### ![CLIENT](images/realm_client.png) `Glide.Notify( table params )`
+
+Shows a notification using Glide's notification system. [Check this page](Notifications) for more information.
+
+***
+### ![CLIENT](images/realm_client.png) `Glide.ShowTip( string text, string icon )`
+
+Shows a one-time notification using Glide's notification system.
+
+`icon` is a path to a image file.
+
+> Note: One-time means that, if you call this function with the same text, it will only show once until the player rejoins the server/reloads the map.
+
+***
+### ![CLIENT](images/realm_client.png) `Glide.ShowKeyTip( string text, number key, string icon )`
+
+Shows a one-time key bind notification using Glide's notification system. Converts the key code to a friendly name.
+
+`text` must contain a `%s` so this function can tell where to put the key.
+
+`key` must be a [KEY](https://wiki.facepunch.com/gmod/Enums/KEY) or [MOUSE](https://wiki.facepunch.com/gmod/Enums/MOUSE) code.
+
+`icon` is a path to a image file.
+
+> Note: One-time means that, if you call this function with the same text and key, it will only show once until the player rejoins the server/reloads the map.
 
 ## Input
 
