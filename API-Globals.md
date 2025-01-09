@@ -131,6 +131,11 @@ Glide.Print( "I've got %i items from the %s marketplace.", 3, "Steam" )
 Same as ![Shared](images/realm_shared.png) `Glide.Print`, but only prints if the `developer` console variable is set to 1 or greater.
 
 ***
+### ![Shared](images/realm_shared.png) `boolean = Glide.GetDevMode()`
+
+This is a convenience function to check if the `developer` console variable is greater than `0`.
+
+***
 ### ![CLIENT](images/realm_client.png) `Glide.GetLanguageText( string phrase )`
 
 This is a wrapper for [`language.GetPhrase`](https://wiki.facepunch.com/gmod/language.GetPhrase), adding `glide.` at the start of the phrase you want to lookup.
