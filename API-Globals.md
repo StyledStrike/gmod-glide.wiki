@@ -14,7 +14,7 @@ When explosions happen, the network event will only be transmitted to clients th
 ***
 ### ![Shared](images/realm_shared.png) `Glide.EXPLOSION_TYPE`
 
-Used on ![SERVER](images/realm_server.png)[`Glide.CreateExplosion`](#-glidecreateexplosion-entity-inflictor-player-attacker-vector-origin-number-radius-number-damage-vector-normal-glideexplosion_type-explosiontype-) and ![CLIENT](images/realm_client.png) `Glide.CreateExplosion`.
+Used on ![SERVER](images/realm_server.png)[`Glide.CreateExplosion`](#-glidecreateexplosion-entity-inflictor-player-attacker-vector-origin-number-radius-number-damage-vector-normal-glideexplosion_type-explosiontype-) and ![CLIENT](images/realm_client.png)[`Glide.CreateExplosion`](#-glidecreateexplosion-vector-pos-vector-normal-glideexplosion_type-explosiontype-).
 
 | Key | Value | Description
 | --- | ----- | -----------
@@ -248,11 +248,6 @@ If `ply` is in a Glide vehicle, switch them to the target `seatIndex`, if it's e
 Finds and returns all human players near a certain position.
 
 ***
-### ![CLIENT](images/realm_client.png) `Glide.CreateExplosion( Vector pos, Vector normal, Glide.EXPLOSION_TYPE explosionType )`
-
-Creates all the necessary particle and sound effects for an explosion, depending on the [type](#-glideexplosion_type).
-
-***
 ### ![CLIENT](images/realm_client.png) `Vector = Glide.GetCameraAimPos()`
 
 Returns the position where the local player's Glide camera is aiming at.
@@ -446,6 +441,11 @@ Utility function to deal damage and send a explosion event to nearby players.
 `inflictor` is required. If `attacker` is not set or invalid, `inflictor` will be used as the attacker instead.
 
 You can find a list of types for `explosionType` [here](#-glideexplosion_type).
+
+***
+### ![CLIENT](images/realm_client.png) `Glide.CreateExplosion( Vector pos, Vector normal, Glide.EXPLOSION_TYPE explosionType )`
+
+Creates all the necessary particle and sound effects for an explosion, depending on the [type](#-glideexplosion_type).
 
 ***
 ### ![SERVER](images/realm_server.png) `boolean, number = Glide.CanLockOnEntity( Entity ent, Vector origin, Vector normal, number threshold, number maxDistance, Player attacker, boolean includeEmpty, Trace traceData )`
