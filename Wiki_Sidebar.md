@@ -6,10 +6,13 @@
 
 * [Editable Car Properties](https://github.com/StyledStrike/gmod-glide/wiki/Editable-Car-Properties)
 * [Vehicle Turrets](https://github.com/StyledStrike/gmod-glide/wiki/Vehicle-Turret)
-* [Notifications](https://github.com/StyledStrike/gmod-glide/wiki/Notifications)
 * [Map Surface Overrides](https://github.com/StyledStrike/gmod-glide/wiki/Map-Surface-Overrides)
 
 ### API
+
+* [Notifications](https://github.com/StyledStrike/gmod-glide/wiki/Notifications)
+* [EngineStream](https://github.com/StyledStrike/gmod-glide/wiki/Engine-Stream)
+* [RangedFeature](https://github.com/StyledStrike/gmod-glide/wiki/Ranged-Feature)
 
 * [Globals](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals)
   * [Constants](https://github.com/StyledStrike/gmod-glide/wiki/API-Globals#constants)
