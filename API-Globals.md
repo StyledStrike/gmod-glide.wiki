@@ -388,11 +388,11 @@ Creates a `glide_projectile`, and sets the specified `attacker` as the player wh
 The projectile will ignore collisions with `parent`.
 
 ***
-### ![SERVER](images/realm_server.png) `Glide.FireBullet( table params, Trace traceData )`
+### ![SERVER](images/realm_server.png) `Glide.FireBullet( table params, table traceFilter )`
 
 Fires a bullet given the specified values on the `params` table.
 
-`traceData` is a optional [Trace structure](https://wiki.facepunch.com/gmod/Structures/Trace). All parameters from it (except `start` and `endpos`) will be used to test the bullet's trace. It can be used to filter entities or collision groups, for example.
+`traceFilter` is a optional table (similar to the `filter` parameter from the [trace structure](https://wiki.facepunch.com/gmod/Structures/Trace)) that will be used to ignore entities on the bullet's trace.
 
 #### Required parameters
 
@@ -448,7 +448,7 @@ You can find a list of types for `explosionType` [here](#-glideexplosion_type).
 Creates all the necessary particle and sound effects for an explosion, depending on the [type](#-glideexplosion_type).
 
 ***
-### ![SERVER](images/realm_server.png) `boolean, number = Glide.CanLockOnEntity( Entity ent, Vector origin, Vector normal, number threshold, number maxDistance, Player attacker, boolean includeEmpty, Trace traceData )`
+### ![SERVER](images/realm_server.png) `boolean, number = Glide.CanLockOnEntity( Entity ent, Vector origin, Vector normal, number threshold, number maxDistance, Player attacker, boolean includeEmpty, table traceFilter )`
 
 Returns `true` if the target entity can be locked on from a starting position (`origin`) and direction (`normal`).
 
@@ -458,16 +458,16 @@ Part of that includes checking if the dot product between `normal` and the direc
 
 Set `includeEmpty` to `true` to include vehicles without a driver.
 
-`traceData` is a optional [Trace structure](https://wiki.facepunch.com/gmod/Structures/Trace), to make use of it's filtering options.
+`traceFilter` is a optional table (similar to the `filter` parameter from the [trace structure](https://wiki.facepunch.com/gmod/Structures/Trace)) that will be used to ignore entities when performing visibility checks.
 
 ***
-### ![SERVER](images/realm_server.png) `boolean, number = Glide.FindLockOnTarget( Vector origin, Vector normal, number threshold, number maxDistance, Player attacker, Trace traceData, table filter )`
+### ![SERVER](images/realm_server.png) `boolean, number = Glide.FindLockOnTarget( Vector origin, Vector normal, number threshold, number maxDistance, Player attacker, table traceFilter, table entFilter )`
 
 Finds all entities that we can lock on with ![SERVER](images/realm_server.png)`Glide.CanLockOnEntity`, then returns which one has the largest dot product between `normal` and the direction towards it.
 
-`traceData` is a optional [Trace structure](https://wiki.facepunch.com/gmod/Structures/Trace), to make use of it's filtering options.
+`traceFilter` is a optional table (similar to the `filter` parameter from the [trace structure](https://wiki.facepunch.com/gmod/Structures/Trace)) that will be used to ignore entities when performing visibility checks.
 
-`filter` is a optional array of entities to ignore.
+`entFilter` is a optional array of entities to not consider as possible targets.
 
 ## Networking
 
